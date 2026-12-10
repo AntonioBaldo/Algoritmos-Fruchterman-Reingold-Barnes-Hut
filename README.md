@@ -69,11 +69,6 @@ El menú en consola permite elegir primero el algoritmo (`1. Fruchterman-Reingol
 
 ### Controles en Pygame
 
-
-
-
-
-
 - **`ESPACIO`**: Pausar / Reanudar la simulación.
 - **`R`**: Reiniciar posiciones aleatorias y temperatura.
 - **`S`**: Guardar captura `.png` en la subcarpeta correspondiente de `capturas/`.
@@ -105,18 +100,18 @@ El menú en consola permite elegir primero el algoritmo (`1. Fruchterman-Reingol
 
 | Modelo | Tamaño | Captura | Video |
 | :--- | :---: | :---: | :---: |
-| **Malla** | 100 nodos | ![BH Malla 100](capturas/barnes_hut/01_malla_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-MALLA-100) |
-| **Malla** | 500 nodos | ![BH Malla 500](capturas/barnes_hut/02_malla_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-MALLA-500) |
-| **Erdős–Rényi** | 100 nodos | ![BH Erdős–Rényi 100](capturas/barnes_hut/03_erdos_renyi_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-ERDOS-100) |
-| **Erdős–Rényi** | 500 nodos | ![BH Erdős–Rényi 500](capturas/barnes_hut/04_erdos_renyi_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-ERDOS-500) |
-| **Gilbert** | 100 nodos | ![BH Gilbert 100](capturas/barnes_hut/05_gilbert_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-GILBERT-100) |
-| **Gilbert** | 500 nodos | ![BH Gilbert 500](capturas/barnes_hut/06_gilbert_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-GILBERT-500) |
-| **Geográfico simple** | 100 nodos | ![BH Geográfico 100](capturas/barnes_hut/07_geografico_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-GEOGRAFICO-100) |
-| **Geográfico simple** | 500 nodos | ![BH Geográfico 500](capturas/barnes_hut/08_geografico_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-GEOGRAFICO-500) |
-| **Barabási–Albert** | 100 nodos | ![BH Barabási–Albert 100](capturas/barnes_hut/09_barabasi_albert_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-BARABASI-100) |
-| **Barabási–Albert** | 500 nodos | ![BH Barabási–Albert 500](capturas/barnes_hut/10_barabasi_albert_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-BARABASI-500) |
-| **Dorogovtsev–Mendes** | 100 nodos | ![BH Dorogovtsev–Mendes 100](capturas/barnes_hut/11_dorogovtsev_mendes_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-DOROGOVTSEV-100) |
-| **Dorogovtsev–Mendes** | 500 nodos | ![BH Dorogovtsev–Mendes 500](capturas/barnes_hut/12_dorogovtsev_mendes_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-BH-DOROGOVTSEV-500) |
+| **Malla** | 100 nodos | ![BH Malla 100](capturas/barnes_hut/01_malla_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/724197f1-835b-491d-941a-532d15999a03) |
+| **Malla** | 500 nodos | ![BH Malla 500](capturas/barnes_hut/02_malla_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/f38f50ee-7d52-41c8-8986-cb678b2af828) |
+| **Erdős–Rényi** | 100 nodos | ![BH Erdős–Rényi 100](capturas/barnes_hut/03_erdos_renyi_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/e158b757-7c1d-4859-abbf-7af4e121ffe5) |
+| **Erdős–Rényi** | 500 nodos | ![BH Erdős–Rényi 500](capturas/barnes_hut/04_erdos_renyi_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/efa1733e-9cbe-4f6d-a0de-159ac7273e0b) |
+| **Gilbert** | 100 nodos | ![BH Gilbert 100](capturas/barnes_hut/05_gilbert_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/d9bc9aa9-57a4-44ec-934f-0ffc67b8d2c8) |
+| **Gilbert** | 500 nodos | ![BH Gilbert 500](capturas/barnes_hut/06_gilbert_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/c780417e-9b8e-478d-a543-63c2ba1adf3c) |
+| **Geográfico simple** | 100 nodos | ![BH Geográfico 100](capturas/barnes_hut/07_geografico_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/97cea48e-ce95-4400-867d-0354f901bc46) |
+| **Geográfico simple** | 500 nodos | ![BH Geográfico 500](capturas/barnes_hut/08_geografico_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/a1ff6f82-7014-4ba6-bb6c-963e5a7b7426) |
+| **Barabási–Albert** | 100 nodos | ![BH Barabási–Albert 100](capturas/barnes_hut/09_barabasi_albert_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/0b908ec2-017d-4b44-864b-79f6d65ccb5a) |
+| **Barabási–Albert** | 500 nodos | ![BH Barabási–Albert 500](capturas/barnes_hut/10_barabasi_albert_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/a11f9ef9-bc9b-4180-8e5f-a5c78d84fd0f) |
+| **Dorogovtsev–Mendes** | 100 nodos | ![BH Dorogovtsev–Mendes 100](capturas/barnes_hut/11_dorogovtsev_mendes_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/41f069b2-6f72-4ec0-a820-56e3aa24d263) |
+| **Dorogovtsev–Mendes** | 500 nodos | ![BH Dorogovtsev–Mendes 500](capturas/barnes_hut/12_dorogovtsev_mendes_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/ec7c0ee7-a213-49f5-9dac-8e510af0d2b7) |
 
 ## 🛠️ Tecnologías y Herramientas
 

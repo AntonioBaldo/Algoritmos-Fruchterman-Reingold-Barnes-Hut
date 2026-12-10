@@ -68,6 +68,12 @@ python3 main.py
 El menú en consola permite elegir primero el algoritmo (`1. Fruchterman-Reingold` o `2. Barnes-Hut`) y después correr cualquiera de los 12 modelos (o todos en secuencia con la opción `0`).
 
 ### Controles en Pygame
+
+
+
+
+
+
 - **`ESPACIO`**: Pausar / Reanudar la simulación.
 - **`R`**: Reiniciar posiciones aleatorias y temperatura.
 - **`S`**: Guardar captura `.png` en la subcarpeta correspondiente de `capturas/`.
@@ -75,22 +81,23 @@ El menú en consola permite elegir primero el algoritmo (`1. Fruchterman-Reingol
 
 ---
 
+
 ## Resultados: Fruchterman–Reingold ($`O(n^2)`$)
 
 | Modelo | Tamaño | Captura | Video |
 | :--- | :---: | :---: | :---: |
-| **Malla** | 100 nodos | ![FR Malla 100](capturas/fruchterman_reingold/01_malla_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-MALLA-100) |
-| **Malla** | 500 nodos | ![FR Malla 500](capturas/fruchterman_reingold/02_malla_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-MALLA-500) |
-| **Erdős–Rényi** | 100 nodos | ![FR Erdős–Rényi 100](capturas/fruchterman_reingold/03_erdos_renyi_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-ERDOS-100) |
-| **Erdős–Rényi** | 500 nodos | ![FR Erdős–Rényi 500](capturas/fruchterman_reingold/04_erdos_renyi_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-ERDOS-500) |
-| **Gilbert** | 100 nodos | ![FR Gilbert 100](capturas/fruchterman_reingold/05_gilbert_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-GILBERT-100) |
-| **Gilbert** | 500 nodos | ![FR Gilbert 500](capturas/fruchterman_reingold/06_gilbert_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-GILBERT-500) |
-| **Geográfico simple** | 100 nodos | ![FR Geográfico 100](capturas/fruchterman_reingold/07_geografico_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-GEOGRAFICO-100) |
-| **Geográfico simple** | 500 nodos | ![FR Geográfico 500](capturas/fruchterman_reingold/08_geografico_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-GEOGRAFICO-500) |
-| **Barabási–Albert** | 100 nodos | ![FR Barabási–Albert 100](capturas/fruchterman_reingold/09_barabasi_albert_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-BARABASI-100) |
-| **Barabási–Albert** | 500 nodos | ![FR Barabási–Albert 500](capturas/fruchterman_reingold/10_barabasi_albert_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-BARABASI-500) |
-| **Dorogovtsev–Mendes** | 100 nodos | ![FR Dorogovtsev–Mendes 100](capturas/fruchterman_reingold/11_dorogovtsev_mendes_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-DOROGOVTSEV-100) |
-| **Dorogovtsev–Mendes** | 500 nodos | ![FR Dorogovtsev–Mendes 500](capturas/fruchterman_reingold/12_dorogovtsev_mendes_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/LINK-FR-DOROGOVTSEV-500) |
+| **Malla** | 100 nodos | ![FR Malla 100](capturas/fruchterman_reingold/01_malla_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/aca42a6b-b2e5-4755-8c19-c9c3a8fa39f6) |
+| **Malla** | 500 nodos | ![FR Malla 500](capturas/fruchterman_reingold/02_malla_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/d4131dbf-cb5e-48c4-98d7-6f61ee8c013d) |
+| **Erdős–Rényi** | 100 nodos | ![FR Erdős–Rényi 100](capturas/fruchterman_reingold/03_erdos_renyi_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/f45fe58d-da97-477d-9218-4ffbd7eb5e35) |
+| **Erdős–Rényi** | 500 nodos | ![FR Erdős–Rényi 500](capturas/fruchterman_reingold/04_erdos_renyi_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/74c66a04-854d-4e94-a4ff-7dfd4636c191) |
+| **Gilbert** | 100 nodos | ![FR Gilbert 100](capturas/fruchterman_reingold/05_gilbert_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/aecc34a0-1221-4371-98b0-49a245617c31) |
+| **Gilbert** | 500 nodos | ![FR Gilbert 500](capturas/fruchterman_reingold/06_gilbert_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/2524836b-5fc3-4578-90a3-c2a1058e5355) |
+| **Geográfico simple** | 100 nodos | ![FR Geográfico 100](capturas/fruchterman_reingold/07_geografico_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/4fbaadd1-37fe-4a2b-9bf5-a354b5397020) |
+| **Geográfico simple** | 500 nodos | ![FR Geográfico 500](capturas/fruchterman_reingold/08_geografico_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/21105198-a7eb-4443-a36c-21b89bd49c18) |
+| **Barabási–Albert** | 100 nodos | ![FR Barabási–Albert 100](capturas/fruchterman_reingold/09_barabasi_albert_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/286bacb5-60d7-4edf-9eb5-7adbb38346d2) |
+| **Barabási–Albert** | 500 nodos | ![FR Barabási–Albert 500](capturas/fruchterman_reingold/10_barabasi_albert_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/a02ad779-8da0-4c5f-bbfc-09b50e5ed365) |
+| **Dorogovtsev–Mendes** | 100 nodos | ![FR Dorogovtsev–Mendes 100](capturas/fruchterman_reingold/11_dorogovtsev_mendes_100.png) | [▶️ Ver video](https://github.com/user-attachments/assets/b0155ced-d59f-4461-be02-0e503e9a0c8c) |
+| **Dorogovtsev–Mendes** | 500 nodos | ![FR Dorogovtsev–Mendes 500](capturas/fruchterman_reingold/12_dorogovtsev_mendes_500.png) | [▶️ Ver video](https://github.com/user-attachments/assets/20fb5f1d-3998-4cbc-9cc7-4b73dbf7b08c) |
 
 ---
 
